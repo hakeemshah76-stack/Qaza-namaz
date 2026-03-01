@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>قضا نماز کیلکولیٹر</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <div class="header-content">
+        <img src="icon.svg" alt="Icon" class="logo">
+        <h1>قضا نماز کیلکولیٹر</h1>
+      </div>
+      <p>اپنی چھوٹی ہوئی نمازوں اور فدیہ کا حساب لگائیں</p>
+    </header>
+
+    <div class="input-section">
+      <div class="input-group">
+        <label for="years">سال</label>
+        <input type="number" id="years" min="0" placeholder="0">
+      </div>
+      <div class="input-group">
+        <label for="months">مہینے</label>
+        <input type="number" id="months" min="0" placeholder="0">
+      </div>
+      <div class="input-group">
+        <label for="days">دن</label>
+        <input type="number" id="days" min="0" placeholder="0">
+      </div>
+      <div class="input-group full-width">
+        <label for="fidyaRate">ایک نماز کے فدیہ / صدقہ فطر کی رقم</label>
+        <div class="input-wrapper">
+          <input type="number" id="fidyaRate" min="0" value="300">
+          <span class="currency">روپے</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <div class="result-card highlight">
+        <div class="result-title">کل دن</div>
+        <div class="result-value" id="res-days">0</div>
+      </div>
+      
+      <div class="grid-2">
+        <div class="result-card">
+          <div class="result-title">ہر فرض نماز</div>
+          <div class="result-subtitle">(فجر، ظہر، عصر، مغرب، عشاء)</div>
+          <div class="result-value text-green" id="res-fard">0 <span class="unit">مرتبہ</span></div>
+        </div>
+        <div class="result-card">
+          <div class="result-title">وتر کی قضا</div>
+          <div class="result-subtitle">(واجب نماز)</div>
+          <div class="result-value text-gold" id="res-witr">0 <span class="unit">مرتبہ</span></div>
+        </div>
+      </div>
+
+      <div class="result-card">
+        <div class="result-title">کل قضا نمازیں (فرض + وتر)</div>
+        <div class="result-value" id="res-total">0</div>
+      </div>
+
+      <div class="result-card primary-card">
+        <div class="result-title">کل فدیہ کی رقم</div>
+        <div class="result-value highlight-value" id="res-fidya">0 <span class="unit">روپے</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

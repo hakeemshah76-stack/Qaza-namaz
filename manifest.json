@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "قضا نماز کیلکولیٹر",
+  "version": "1.0",
+  "description": "Calculate missed prayers and fidya amount professionally in Urdu.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg",
+    "default_title": "Qaza Namaz Calculator"
+  },
+  "icons": {
+    "128": "icon.svg"
+  }
+}
